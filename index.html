@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tinda Accounting Consultants | Nairobi, Kenya</title>
+<meta name="claude:search" content="Homepage for Tinda Accounting Consultants, a Kenyan accounting and tax advisory firm in Nairobi. Lists nine service areas covering bookkeeping, KRA tax compliance, tax disputes, audit, payroll and company registration, plus industries, a tax calendar, FAQ and contact form. Royal navy and gold 3D design.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070B2E"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#070B2E;--navy:#0D1445;--royal:#2A2F9E;--violet:#5B3FD1;--gold:#E2B84A;--gold2:#B8892A;--ivory:#F6F1E3;--mute:#B9BCDD;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--ink);color:var(--ivory);font:400 17px/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(900px 600px at 80% -10%,#3a2fb5aa,transparent 60%),radial-gradient(700px 500px at -10% 40%,#1c2a9a77,transparent 60%);z-index:-1}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1160px;margin:auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+/* nav */
+nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:#070B2Ecc;border-bottom:1px solid #e2b84a33}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:Fraunces,serif;font-weight:700;font-size:20px}
+.logo i{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--gold),var(--gold2));display:grid;place-items:center;color:var(--ink);font-style:normal;box-shadow:0 6px 18px #e2b84a55}
+.logo small{display:block;font:500 10px/1 Manrope;letter-spacing:.18em;color:var(--gold);margin-top:3px}
+.links{display:flex;gap:28px;align-items:center}
+.links a{text-decoration:none;font-weight:500;font-size:15px;color:var(--mute)}
+.links a:hover{color:var(--gold)}
+.btn{display:inline-block;padding:14px 26px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:700 16px Manrope,sans-serif;transition:transform .2s,box-shadow .2s}
+.gold{background:linear-gradient(135deg,#F3D27A,var(--gold) 50%,var(--gold2));color:var(--ink);box-shadow:0 10px 30px #e2b84a44,inset 0 1px 0 #fff8}
+.gold:hover{transform:translateY(-3px);box-shadow:0 16px 40px #e2b84a66}
+.ghost{border:1px solid #e2b84a88;color:var(--ivory);background:transparent}
+.ghost:hover{background:#e2b84a22}
+.links .btn{padding:10px 20px;color:var(--ink)}
+/* hero */
+.hero{padding:70px 0 90px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,72px)}
+.hero h1 span{background:linear-gradient(90deg,#F3D27A,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mute);max-width:52ch;font-size:19px;margin:22px 0 32px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:flex;gap:26px;margin-top:40px;flex-wrap:wrap;color:var(--mute);font-size:14px}
+.trust b{display:block;font:700 28px Fraunces,serif;color:var(--gold)}
+/* 3D scene */
+.scene{height:460px;perspective:1100px;position:relative;overflow:hidden;isolation:isolate;border-radius:30px;border:1px solid #e2b84a44;background:radial-gradient(circle at 50% 55%,#3a2fb566,transparent 70%)}.hero .wrap>div{min-width:0}
+.stage{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(58deg) rotateZ(-35deg) scale(.74);transition:transform .15s ease-out}
+.floor{position:absolute;left:50%;top:50%;width:380px;height:380px;margin:-190px;border-radius:24px;background:linear-gradient(135deg,#1b2290,#0b1048);border:1px solid #e2b84a66;box-shadow:0 0 80px #5b3fd1aa;background-image:linear-gradient(#e2b84a22 1px,transparent 1px),linear-gradient(90deg,#e2b84a22 1px,transparent 1px);background-size:38px 38px}
+.bar{position:absolute;width:56px;height:56px;transform-style:preserve-3d;left:calc(50% - 28px + var(--x));top:calc(50% - 28px + var(--y));animation:rise 5s ease-in-out infinite;animation-delay:var(--d)}
+.bar b{position:absolute;inset:0;display:block}
+.bar .t{background:linear-gradient(135deg,#F9E3A0,var(--gold));transform:translateZ(var(--h))}
+.bar .f{height:var(--h);top:100%;transform-origin:top;transform:rotateX(-90deg);background:linear-gradient(#c99a2f,#6c4d10)}
+.bar .r{width:var(--h);left:100%;transform-origin:left;transform:rotateY(90deg);background:linear-gradient(90deg,#9b7119,#4a3208)}
+@keyframes rise{0%,100%{transform:scaleZ(1) translateZ(0)}50%{transform:translateZ(14px)}}
+.coin{position:absolute;left:50%;top:50%;width:92px;height:92px;margin:-46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3bf,var(--gold) 45%,var(--gold2));box-shadow:0 0 0 7px #b8892a,0 18px 40px #000a;display:grid;place-items:center;font:700 26px Fraunces,serif;color:#5a3f08;animation:float 6s ease-in-out infinite}
+.c1{transform:translate(-90px,-210px);animation-name:spin1}.c2{transform:translate(210px,70px) scale(.7);animation-name:spin2}.c3{transform:translate(-210px,150px) scale(.55);animation-name:spin1;animation-delay:-2s}
+@keyframes spin1{0%,100%{transform:translate(-90px,-210px) rotateY(0)}50%{transform:translate(-90px,-250px) rotateY(180deg)}}
+@keyframes spin2{0%,100%{transform:translate(210px,70px) scale(.7) rotateY(0)}50%{transform:translate(210px,30px) scale(.7) rotateY(-180deg)}}
+.scene .tag{z-index:3;position:absolute;padding:10px 16px;border-radius:14px;background:#0D1445dd;border:1px solid #e2b84a66;font-size:14px;box-shadow:0 14px 34px #0008;animation:float 5s ease-in-out infinite}
+.tag b{color:var(--gold)}
+.tg1{left:0;top:40px}.tg2{right:0;bottom:50px;animation-delay:-2s}
+@keyframes float{50%{translate:0 -12px}}
+/* sections */
+section{padding:90px 0}
+.head{max-width:640px;margin-bottom:48px}
+.head h2{font-size:clamp(32px,4.4vw,48px)}
+.head p{color:var(--mute);margin:14px 0 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;perspective:1000px}
+.card{padding:32px 28px;border-radius:22px;background:linear-gradient(160deg,#1a2182,#0c1248 70%);border:1px solid #e2b84a40;box-shadow:0 24px 50px #0007,inset 0 1px 0 #ffffff22;transform-style:preserve-3d;transition:transform .15s ease-out,border-color .3s}
+.card:hover{border-color:var(--gold)}
+.ico{width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,var(--gold),var(--gold2));display:grid;place-items:center;font-size:26px;margin-bottom:20px;transform:translateZ(16px);box-shadow:0 12px 24px #e2b84a44}
+.card h3{font-size:23px;margin-bottom:10px;transform:translateZ(8px)}
+.card p{margin:0;color:var(--mute);font-size:15.5px}
+.band{background:linear-gradient(120deg,#17206f,#4b2fb8);border-block:1px solid #e2b84a55}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stats b{display:block;font:700 clamp(36px,5vw,56px) Fraunces,serif;color:var(--gold)}
+.stats span{color:#dcdcf5;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+.step{position:relative;padding:28px 22px;border-left:2px solid var(--gold);background:#ffffff08;border-radius:0 18px 18px 0}
+.step::before{counter-increment:s;content:counter(s);font:700 44px Fraunces,serif;color:var(--gold);opacity:.9;display:block;line-height:1}
+.step h3{font-size:21px;margin:10px 0 8px}.step p{margin:0;color:var(--mute);font-size:15px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.why ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:16px}
+.why li{padding-left:36px;position:relative;color:var(--mute)}
+.why li b{color:var(--ivory)}
+.why li::before{content:"✓";position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-size:13px;font-weight:700}
+.quote{padding:40px;border-radius:26px;background:linear-gradient(150deg,#232ba8,#0d1348);border:1px solid #e2b84a66;box-shadow:0 30px 70px #000a;transform:rotateY(-4deg)}.why>*{min-width:0}
+.quote p{font:500 22px/1.5 Fraunces,serif;margin:0 0 20px}
+.quote small{color:var(--gold)}
+/* contact */
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px}
+.info p{color:var(--mute);margin:0 0 22px}.info b{color:var(--gold);display:block}
+form{padding:34px;border-radius:24px;background:#ffffff0d;border:1px solid #e2b84a55;display:grid;gap:16px}
+label{font-size:14px;font-weight:500;display:grid;gap:7px}
+input,select,textarea{font:inherit;padding:14px;border-radius:12px;border:1px solid #6b70c9;background:#0a0f3a;color:var(--ivory)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+#msg{margin:0;color:var(--gold);min-height:24px;font-weight:500}
+.card ul{margin:0;padding:0;list-style:none;display:grid;gap:7px;color:var(--mute);font-size:15px}.card li{padding-left:20px;position:relative}.card li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
+.chips{display:flex;flex-wrap:wrap;gap:12px}.chips span{padding:12px 20px;border-radius:999px;border:1px solid #e2b84a77;background:linear-gradient(160deg,#1a2182,#0c1248);font-weight:500;box-shadow:0 8px 20px #0006}
+.tbl{overflow-x:auto;border-radius:20px;border:1px solid #e2b84a55;background:#ffffff0a}table{border-collapse:collapse;width:100%;min-width:480px}th,td{text-align:left;padding:16px 22px;border-bottom:1px solid #e2b84a22}th{background:#2a2f9e88;color:var(--gold);font-family:Fraunces,serif}tr:last-child td{border:0}
+.faq{display:grid;gap:12px;max-width:820px}details{border:1px solid #e2b84a55;border-radius:16px;background:#ffffff0a;padding:6px 22px}summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none}summary::after{content:"+";float:right;color:var(--gold);font-size:22px}details[open] summary::after{content:"−"}details p{margin:0 0 16px;color:var(--mute)}
+footer{padding:36px 0;border-top:1px solid #e2b84a33;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:900px){.hero .wrap,.why,.contact{grid-template-columns:1fr}.grid,.steps{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.links a:not(.btn){display:none}.scene{height:380px}.quote{transform:none}}
+@media(max-width:560px){.grid,.steps{grid-template-columns:1fr}.scene{height:330px}.logo small{display:none}.links .btn{padding:9px 14px;font-size:14px}}
+.grid{gap:28px;align-items:start}.card{position:relative;z-index:0}.card:hover{z-index:2}.card::before{content:"";position:absolute;left:28px;top:0;width:64px;height:4px;border-radius:0 0 4px 4px;background:linear-gradient(90deg,#F3D27A,var(--gold2))}
+section+section,.band+section{border-top:1px solid #e2b84a1f}
+.rib{overflow:hidden;border-block:1px solid #e2b84a55;background:#0D1445;padding:16px 0}.rib div{display:flex;gap:48px;width:max-content;animation:mq 45s linear infinite}.rib span{font:700 20px Fraunces,serif;color:var(--gold);white-space:nowrap}.rib span::after{content:"◆";margin-left:48px;color:#ffffff66;font-size:12px}@keyframes mq{to{transform:translateX(-50%)}}
+.tabbar,.wa,.card .more{display:none}
+html{-webkit-text-size-adjust:100%}a,button,summary{-webkit-tap-highlight-color:transparent}
+@media(max-width:700px){
+body{font-size:16px;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+.wrap{padding:0 18px}nav .wrap{height:60px}.logo{font-size:18px}.logo i{width:34px;height:34px}
+.hero{padding:30px 0 44px}.hero .wrap{gap:26px}.hero h1{font-size:clamp(34px,10vw,44px)}.hero p{font-size:17px;margin:16px 0 24px}
+.cta .btn{flex:1 1 100%;text-align:center;min-height:50px}.trust{gap:0;margin-top:28px;display:grid;grid-template-columns:repeat(3,1fr);text-align:center}.trust b{font-size:24px}
+.scene{height:300px;border-radius:24px}.tag{font-size:12px!important;padding:7px 11px!important}.tg1{top:14px!important;left:12px!important}.tg2{right:12px!important;bottom:14px!important}
+section{padding:54px 0}.head{margin-bottom:28px}.head h2{font-size:30px}
+.rib span{font-size:16px}.rib div{gap:30px}.rib span::after{margin-left:30px}
+.card{padding:24px 20px;border-radius:20px}.card h3{font-size:21px}.ico{width:48px;height:48px;font-size:22px;margin-bottom:14px}
+.card ul{max-height:0;overflow:hidden;transition:max-height .4s ease}.card.open ul{max-height:900px;margin-top:16px}
+.card .more{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:16px;padding:13px 16px;min-height:46px;border-radius:12px;border:1px solid #e2b84a77;background:#e2b84a1a;color:var(--gold);font:700 15px Manrope,sans-serif;cursor:pointer}
+.card .more::after{content:"+";font-size:22px;line-height:1}.card.open .more::after{content:"−"}
+.stats{gap:26px 12px}.stats b{font-size:38px}.step{padding:22px 18px}
+.chips{gap:9px}.chips span{padding:10px 15px;font-size:14px}
+th,td{padding:13px 14px;font-size:15px}
+details{padding:2px 16px}summary{padding:15px 0;min-height:48px}
+form{padding:22px 18px}input,select,textarea{font-size:16px;padding:14px;min-height:48px}form .btn{min-height:52px;width:100%}
+.quote{padding:26px 22px}.quote p{font-size:19px}
+footer{padding:28px 0}footer .wrap{flex-direction:column}
+.tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:30;padding:6px;border-radius:22px;background:#0D1445ee;backdrop-filter:blur(16px);border:1px solid #e2b84a66;box-shadow:0 14px 40px #000c}
+.tabbar a{display:grid;justify-items:center;gap:2px;padding:8px 0;min-height:52px;border-radius:16px;text-decoration:none;font-size:11px;font-weight:700;color:var(--mute)}.tabbar a span{font-size:19px;line-height:1}
+.tabbar a.on{background:linear-gradient(135deg,#F3D27A,var(--gold2));color:var(--ink)}
+.wa{display:grid;place-items:center;position:fixed;right:16px;bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:30;width:54px;height:54px;border-radius:50%;background:#25D366;color:#fff;font-size:26px;text-decoration:none;box-shadow:0 10px 26px #000a}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#top" aria-label="Tinda Accounting Consultants home"><i>T</i><span>Tinda<small>ACCOUNTING CONSULTANTS</small></span></a>
+<div class="links"><a href="#services">Services</a><a href="#industries">Industries</a><a href="#calendar">Tax calendar</a><a href="#faq">FAQ</a><a class="btn gold" href="#contact">Book a consultation</a></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div>
+<h1>Numbers you can trust. <span>Growth you can see.</span></h1>
+<p>Tinda Accounting Consultants offers accounting, tax, audit, payroll, company secretarial and advisory services in one place. We help Kenyan businesses stay KRA-compliant, keep clean books and make confident decisions.</p>
+<div class="cta"><a class="btn gold" href="#contact">Book a free consultation</a><a class="btn ghost" href="#services">See our services</a></div>
+<div class="trust"><div><b>KRA</b>Tax compliance</div><div><b>IFRS</b>Reporting standards</div><div><b>KES</b>Built for Kenya</div></div>
+</div>
+<div class="scene" id="scene" aria-hidden="true">
+<div class="stage" id="stage">
+<div class="floor"></div>
+<div class="bar" style="--x:-110px;--y:80px;--h:50px;--d:0s"><b class="t"></b><b class="f"></b><b class="r"></b></div>
+<div class="bar" style="--x:-40px;--y:30px;--h:95px;--d:-1s"><b class="t"></b><b class="f"></b><b class="r"></b></div>
+<div class="bar" style="--x:30px;--y:-20px;--h:140px;--d:-2s"><b class="t"></b><b class="f"></b><b class="r"></b></div>
+<div class="bar" style="--x:100px;--y:-70px;--h:200px;--d:-3s"><b class="t"></b><b class="f"></b><b class="r"></b></div>
+<div class="coin c1">K</div><div class="coin c2">K</div><div class="coin c3">K</div>
+</div>
+<div class="tag tg1">Tax filed <b>on time</b></div>
+<div class="tag tg2">Profit <b>+32%</b> year on year</div>
+</div>
+</div></header>
+
+<div class="rib" aria-hidden="true"><div><span>Bookkeeping</span><span>VAT &amp; eTIMS</span><span>PAYE &amp; Payroll</span><span>Corporate Tax</span><span>Transfer Pricing</span><span>Statutory Audit</span><span>KRA Disputes</span><span>Company Registration</span><span>CFO Advisory</span><span>Bookkeeping</span><span>VAT &amp; eTIMS</span><span>PAYE &amp; Payroll</span><span>Corporate Tax</span><span>Transfer Pricing</span><span>Statutory Audit</span><span>KRA Disputes</span><span>Company Registration</span><span>CFO Advisory</span></div></div>
+<section id="services"><div class="wrap">
+<div class="head"><h2>Every accounting and tax service your business needs</h2><p>Nine service areas, from daily bookkeeping to tax disputes at the Tax Appeals Tribunal. One firm, one point of contact.</p></div>
+<div class="grid tilt">
+<div class="card"><div class="ico">📒</div><h3>Accounting &amp; bookkeeping</h3><ul><li>Daily and monthly bookkeeping</li><li>Bank and supplier reconciliations</li><li>Management accounts and cash flow reports</li><li>Financial statements (IFRS and IFRS for SMEs)</li><li>Fixed asset registers and depreciation</li><li>Debtors, creditors and stock records</li><li>Backlog clean-up and catch-up accounting</li><li>QuickBooks, Zoho, Xero and Sage setup and training</li><li>eTIMS-ready invoicing</li><li>Outsourced finance department</li></ul></div>
+<div class="card"><div class="ico">🏛️</div><h3>Tax compliance</h3><ul><li>Corporate income tax returns</li><li>VAT returns and eTIMS compliance</li><li>PAYE, withholding tax and installment tax</li><li>Individual and sole trader returns</li><li>Turnover tax and rental income (MRI) tax</li><li>Excise duty and digital service tax</li><li>Capital gains and other taxes</li><li>KRA PIN and tax obligation registration</li><li>Tax Compliance Certificates (TCC)</li><li>Customs and import duty support</li></ul></div>
+<div class="card"><div class="ico">🧭</div><h3>Tax advisory &amp; planning</h3><ul><li>Tax planning and structuring</li><li>Tax health checks</li><li>Tax due diligence for deals and investors</li><li>Transfer pricing documentation</li><li>International tax and double taxation relief</li><li>Mergers, acquisitions and restructuring tax</li><li>Written tax opinions</li><li>Finance Act updates and impact briefings</li><li>Tax training for staff and boards</li></ul></div>
+<div class="card"><div class="ico">⚖️</div><h3>Tax disputes &amp; KRA audits</h3><ul><li>KRA audit and investigation support</li><li>Objections and appeals</li><li>Tax Appeals Tribunal representation support</li><li>Tax amnesty applications</li><li>Payment plans with KRA</li><li>Penalty and interest waivers</li><li>Tax refund and overpayment claims</li></ul></div>
+<div class="card"><div class="ico">🔍</div><h3>Audit &amp; assurance</h3><ul><li>Statutory audits</li><li>Review and compilation engagements</li><li>Agreed-upon procedures</li><li>Internal audit</li><li>IT and systems audit</li><li>Donor and grant audits</li><li>SACCO and NGO audits</li><li>Forensic accounting and fraud investigation</li><li>Financial due diligence</li></ul></div>
+<div class="card"><div class="ico">👥</div><h3>Payroll &amp; employment compliance</h3><ul><li>Payroll processing and payslips</li><li>PAYE, NSSF, SHIF and Housing Levy remittances</li><li>NITA and other statutory deductions</li><li>P9 forms and employer returns</li><li>Employee benefit and pension compliance</li><li>Expatriate and global mobility tax</li><li>Staff secondment and outsourcing</li></ul></div>
+<div class="card"><div class="ico">🚀</div><h3>Business setup &amp; company secretarial</h3><ul><li>Company, partnership and business name registration</li><li>NGO, society, trust and SACCO registration</li><li>Beneficial ownership filings</li><li>Annual returns and CR12 searches</li><li>Share transfers and director changes</li><li>Business permits and licences</li><li>NSSF, SHA and NITA registration</li><li>Foreign company registration</li><li>Company dissolution and deregistration</li></ul></div>
+<div class="card"><div class="ico">📈</div><h3>Business advisory &amp; CFO services</h3><ul><li>Budgeting and forecasting</li><li>Business plans and feasibility studies</li><li>Financial modelling</li><li>Business and asset valuation</li><li>Loan and investor funding proposals</li><li>Internal controls and risk advisory</li><li>Governance and board reporting</li><li>Part-time CFO and finance training</li></ul></div>
+<div class="card"><div class="ico">🛡️</div><h3>Specialised &amp; personal services</h3><ul><li>NGO and donor fund accounting</li><li>SACCO and cooperative accounting</li><li>Insolvency, receivership and liquidation support</li><li>Personal financial and estate tax planning</li><li>Diaspora and non-resident tax</li><li>Digital and e-commerce business tax</li><li>Investment and capital markets reporting</li></ul></div>
+</div></div></section>
+
+<div class="band"><div class="wrap" style="padding-block:54px"><div class="stats">
+<div><b data-n="500">0</b><span>Clients served</span></div>
+<div><b data-n="12">0</b><span>Years of experience</span></div>
+<div><b data-n="98">0</b><span>% returns filed on time</span></div>
+<div><b data-n="24">0</b><span>Hour reply on enquiries</span></div>
+</div></div></div>
+
+<section id="process"><div class="wrap">
+<div class="head"><h2>How we work with you</h2><p>A simple path from first call to steady, stress-free finances.</p></div>
+<div class="steps">
+<div class="step"><h3>Discovery call</h3><p>We learn your business, your books and your biggest worries.</p></div>
+<div class="step"><h3>Clear proposal</h3><p>You get a fixed monthly fee and a defined scope. No surprises.</p></div>
+<div class="step"><h3>Onboarding</h3><p>We clean up records, connect your systems and set deadlines.</p></div>
+<div class="step"><h3>Ongoing support</h3><p>Monthly reports, filings and a named accountant you can call.</p></div>
+</div></div></section>
+
+<section id="why"><div class="wrap why">
+<div><div class="head" style="margin:0"><h2>Local expertise. Professional standards.</h2></div>
+<ul>
+<li><b>Deep KRA knowledge.</b> We keep up with every Finance Act change so you never pay penalties you could have avoided.</li>
+<li><b>Plain language.</b> Your reports come with explanations, not jargon.</li>
+<li><b>Confidential by default.</b> Your financial data is protected and shared only with your permission.</li>
+<li><b>A real person on the line.</b> One dedicated accountant who knows your business.</li>
+</ul></div>
+<div class="quote"><p>“Tinda cleared our tax backlog in weeks and now we know our numbers every month. It changed how we run the business.”</p><small>Sample testimonial. Replace with a real client quote.</small></div>
+</div></section>
+
+<section id="industries"><div class="wrap">
+<div class="head"><h2>Built for the way Kenya does business</h2><p>We know the rules and the cash flow realities of your sector.</p></div>
+<div class="chips"><span>Retail &amp; wholesale</span><span>Agribusiness &amp; horticulture</span><span>Real estate &amp; construction</span><span>Hospitality &amp; tourism</span><span>Transport &amp; logistics</span><span>Healthcare &amp; pharmacies</span><span>Education &amp; schools</span><span>NGOs &amp; donor projects</span><span>SACCOs &amp; cooperatives</span><span>Manufacturing</span><span>Technology &amp; start-ups</span><span>E-commerce &amp; digital creators</span><span>Professional firms</span><span>Churches &amp; societies</span></div>
+</div></section>
+
+<section id="calendar"><div class="wrap">
+<div class="head"><h2>Key Kenyan tax dates at a glance</h2><p>Never miss a deadline. We track these for every client. Always confirm current dates on the KRA website, as rules change with each Finance Act.</p></div>
+<div class="tbl"><table><thead><tr><th>Obligation</th><th>Usual due date</th></tr></thead><tbody>
+<tr><td>PAYE, VAT and withholding tax</td><td>By the 20th of the following month</td></tr>
+<tr><td>NSSF, SHIF and Housing Levy</td><td>By the 9th of the following month</td></tr>
+<tr><td>Turnover tax and MRI</td><td>By the 20th of the following month</td></tr>
+<tr><td>Individual income tax return</td><td>30 June each year</td></tr>
+<tr><td>Corporate installment tax</td><td>20th day of the 4th, 6th, 9th and 12th months of the year</td></tr>
+<tr><td>Corporate income tax return</td><td>Six months after the financial year end</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<div class="head"><h2>Questions we hear often</h2></div>
+<div class="faq">
+<details><summary>Do I need an accountant if my business is small?</summary><p>Yes. Even small businesses must keep proper records, file monthly and annual returns and use eTIMS invoicing. Late filing attracts penalties, so a monthly package often costs less than one missed deadline.</p></details>
+<details><summary>Can you help if I have not filed returns for years?</summary><p>Yes. We rebuild your records, calculate what is owed, and where eligible apply for amnesty or penalty waivers and agree a payment plan with KRA.</p></details>
+<details><summary>What happens if KRA audits me?</summary><p>We review the notice, gather your documents, speak to KRA on your behalf and prepare objections or appeals if the assessment is wrong.</p></details>
+<details><summary>How much do your services cost?</summary><p>We quote a fixed monthly or per-project fee after a free discovery call. You will know the scope and the price before we start.</p></details>
+<details><summary>Do you work with clients outside Nairobi or abroad?</summary><p>Yes. We work online with clients across Kenya and with Kenyans in the diaspora and foreign firms operating here.</p></details>
+<details><summary>Which accounting software do you use?</summary><p>We work with QuickBooks, Zoho Books, Xero, Sage and Excel, and can set up and train your team on whichever suits you.</p></details>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+<div class="info"><div class="head" style="margin-bottom:28px"><h2>Let’s talk about your numbers</h2><p>Tell us what you need and we’ll reply within one working day.</p></div>
+<p><b>Office</b>Nairobi, Kenya</p><p><b>Phone</b>+254 700 000 000</p><p><b>Email</b>info@tindaaccounting.co.ke</p><p><b>Hours</b>Monday to Friday, 8:00 am to 5:00 pm</p></div>
+<form id="f">
+<label>Full name<input required name="n" autocomplete="name"></label>
+<label>Email<input required type="email" name="e" autocomplete="email"></label>
+<label>Service needed<select name="s"><option>Accounting &amp; bookkeeping</option><option>Tax compliance</option><option>Tax advisory &amp; planning</option><option>Tax disputes &amp; KRA audits</option><option>Audit &amp; assurance</option><option>Payroll &amp; employment compliance</option><option>Business setup &amp; company secretarial</option><option>Business advisory &amp; CFO services</option><option>Specialised &amp; personal services</option></select></label>
+<label>How can we help?<textarea rows="4" name="m"></textarea></label>
+<button class="btn gold" type="submit">Send my request</button>
+<p id="msg" role="status"></p>
+</form></div></section>
+
+<a class="wa" href="https://wa.me/254700000000" aria-label="Chat on WhatsApp">💬</a>
+<div class="tabbar" role="navigation" aria-label="Quick menu"><a href="#top" class="on"><span>🏠</span>Home</a><a href="#services"><span>📊</span>Services</a><a href="#calendar"><span>📅</span>Dates</a><a href="#faq"><span>❓</span>FAQ</a><a href="#contact"><span>✉️</span>Contact</a></div>
+<footer><div class="wrap"><span>© 2026 Tinda Accounting Consultants. All rights reserved.</span><span>Nairobi, Kenya</span></div></footer>
+
+<script>
+(function(){
+var st=document.getElementById('stage'),sc=document.getElementById('scene');
+if(sc&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+sc.addEventListener('mousemove',function(e){var r=sc.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;st.style.transform='rotateX('+(58-y*18)+'deg) rotateZ('+(-35+x*30)+'deg) scale(.74)'});
+sc.addEventListener('mouseleave',function(){st.style.transform=''});
+document.querySelectorAll('.tilt .card').forEach(function(c){
+c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='rotateY('+x*14+'deg) rotateX('+(-y*14)+'deg) translateY(-6px)'});
+c.addEventListener('mouseleave',function(){c.style.transform=''})})}
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;var el=en.target,n=+el.dataset.n,i=0;io.unobserve(el);var t=setInterval(function(){i+=Math.max(1,Math.ceil(n/40));if(i>=n){i=n;clearInterval(t)}el.textContent=i+(n==500?'+':'')},30)})});
+document.querySelectorAll('[data-n]').forEach(function(e){io.observe(e)});
+document.querySelectorAll('.card').forEach(function(c){var u=c.querySelector('ul');if(!u)return;var b=document.createElement('button');b.type='button';b.className='more';b.textContent='View all services';b.setAttribute('aria-expanded','false');b.addEventListener('click',function(){var o=c.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Show less':'View all services'});c.appendChild(b)});
+var tabs=[].slice.call(document.querySelectorAll('.tabbar a'));
+function mark(){var y=scrollY+innerHeight*.35,cur=0;tabs.forEach(function(a,i){var t=document.querySelector(a.getAttribute('href'));if(t&&t.offsetTop<=y)cur=i});tabs.forEach(function(a,i){a.classList.toggle('on',i===cur)})}
+addEventListener('scroll',mark,{passive:true});mark();
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var n=this.n.value.split(' ')[0];document.getElementById('msg').textContent='Thank you, '+n+'. We have your request and will reply within one working day.';this.reset()});
+})();
+</script>
+</body>
+</html>

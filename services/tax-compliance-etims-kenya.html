@@ -49,6 +49,26 @@ footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media(max-width:850px){.hero-grid,.split{grid-template-columns:1fr;gap:25px}.hero{padding:70px 0 60px}.hero-art{min-height:290px}.grid{grid-template-columns:repeat(2,1fr)}.section{padding:65px 0}}
 @media(max-width:600px){.wrap{width:calc(100% - 34px)}.nav{min-height:68px}.navlinks{gap:12px}.navlinks a:not(.btn){display:none}.hero{padding:58px 0 48px}.hero h1{font-size:clamp(39px,11vw,50px)}.hero p{font-size:15px}.hero-art{min-height:275px}.orb{width:235px}.orb span{font-size:68px}.f1{right:0;top:0}.f2{left:0;bottom:0}.grid{grid-template-columns:1fr}.panel{padding:25px 21px}.cta-band{display:block;padding:25px 21px}.cta-band .btn{margin-top:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* Global premium refinement — consistent Royal Navy & Gold identity */
+:root{--gold:#E2B84A;--goldhi:#F3D27A;--ivory:#F6F1E3;--mute:#B9BCDD}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,"DM Sans",Arial,sans-serif;letter-spacing:.005em}
+header{box-shadow:0 12px 34px #0003}
+a{transition:color .2s ease}
+h1,h2,h3{letter-spacing:-.035em}
+h1{line-height:1.08}
+.hero{isolation:isolate}
+.hero:before{pointer-events:none}
+.btn,.cta{border-radius:4px;letter-spacing:.045em;text-transform:uppercase;box-shadow:0 12px 30px #e2b84a25}
+.btn:hover,.cta:hover{filter:brightness(1.07);transform:translateY(-2px)}
+.panel,.card{border-radius:5px;box-shadow:0 18px 45px #0003}
+.panel{background:linear-gradient(145deg,#171f65,#0b123c);border-color:#e2b84a66}
+.card{background:linear-gradient(150deg,#171f65,#0b123c);border-color:#e2b84a55}
+footer{border-top-color:#e2b84a66}
+@media(max-width:650px){.wrap{width:calc(100% - 34px)}h1{line-height:1.1}.btn,.cta{max-width:100%;text-align:center}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
+
 </style></head><body>
 <header><div class="wrap nav"><a class="brand" href="../">TINDA ACCOUNTING CONSULTANTS</a><nav class="navlinks" aria-label="Main navigation"><a href="../#services">Services</a><a href="../blog/">Insights</a><a href="../#approach">Our approach</a><a href="../#contact" class="btn">Enquire now</a></nav></div></header>
 <main><section class="hero"><div class="wrap hero-grid"><div><span class="tag">Kenyan tax compliance</span><h1>Tax Compliance & eTIMS <span style="color:#F3D27A">in Kenya.</span></h1><p>Tax compliance is easier to manage when records, deadlines and responsibilities are clear. We help organisations understand their applicable obligations, organise supporting information and maintain a disciplined compliance process.</p><div class="hero-actions"><a class="btn" href="https://wa.me/254712950448?text=Hello%20Tinda%20Accounting%20Consultants%2C%20I%20would%20like%20to%20discuss%20tax%20compliance%20%26%20etims%20support.">Discuss your requirements</a><a class="btn ghost" href="../#services">Explore all services</a></div></div><div class="hero-art"><div class="orb"><span>T</span></div><div class="floating f1"><b>Clarity first</b>Structured financial information</div><div class="floating f2"><b>Practical support</b>Scope agreed in advance</div></div></div></section>
